@@ -1,0 +1,9 @@
+[project]
+name = "resume-shortlist-fairness-audit"
+version = "1.0.0"
+description = "Fairness audit of a candidate shortlisting model (academic project)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
